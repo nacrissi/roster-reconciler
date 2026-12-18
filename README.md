@@ -120,7 +120,7 @@ node bin/reconcile.js --apply --approver someone@example.com    # refused: not o
 
 This is a from-scratch rebuild of one piece of my work on a retail field-sales program. No employer code or data is in this repo.
 
-Field-rep onboarding was slow. The delay traced back to a roster split across four systems that never agreed. I built one automation to provision Workspace accounts through the Admin SDK, enforce 2FA gates and reconcile all four. It cut onboarding time about 60% across 125+ reps in the US, Canada and Mexico. The paired access reconciliation synced 200+ users across the program, and each automation shipped with an SOP so the team could run it on their own.
+Field-rep onboarding was slow. The delay traced back to a roster split across four systems that never agreed. I built one automation to provision Workspace accounts through the Admin SDK, enforce 2FA gates and reconcile all four. New-rep account setup went from about an hour to 15 minutes across 125+ reps in the US, Canada and Mexico. The paired access reconciliation synced 200+ users across the program, and each automation shipped with an SOP so the team could run it on their own.
 
 ## License
 
